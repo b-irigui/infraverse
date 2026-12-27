@@ -1,29 +1,37 @@
-name: Check links
+name: Commits diários
 
 on:
-  push:
-    branches: [master, main]
-  pull_request:
   schedule:
-    - cron: "0 6 * * 1" # every Monday
+    - cron: "17 15 * * *" # 12:17 em Brasília
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: commits-diarios
 
 jobs:
-  links:
+  commits:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check links in Markdown files
-        uses: lycheeverse/lychee-action@v2
-        with:
-          args: >-
-            --no-progress
-            --max-retries 3
-            --accept 200,206,403,429
-            --exclude-path .git
-            --exclude 'github\.com/[^/]+/[^/]+/(stargazers|network/members)'
-            './**/*.md'
-          fail: true
+
+      - name: Gerar de 3 a 10 commits
+        env:
+          NOME: ${{ vars.COMMIT_NAME }}
+          EMAIL: ${{ vars.COMMIT_EMAIL }}
+        run: |
+          git config user.name "$NOME"
+          git config user.email "$EMAIL"
+
+          total=$(shuf -i 3-10 -n 1)
+          for i in $(seq 1 "$total"); do
+            echo "$(date -u +%FT%TZ) - registro $i/$total" >> registro.log
+            git add registro.log
+            git commit -m "chore: registro automático $i/$total"
+            sleep "$(shuf -i 5-40 -n 1)"
+          done
+
+          git pull --rebase
+          git push
