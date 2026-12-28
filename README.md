@@ -56,7 +56,7 @@ Every icon links to the service's official page.
     <th><img src="images/aws.png" height="50" alt="AWS"/><br/>AWS</th>
     <th><img src="images/azure.png" height="50" alt="Azure"/><br/>Azure</th>
     <th><img src="images/googlecloud.png" height="50" alt="Google Cloud"/><br/>GCP</th>
-    <th><a href="https://www.oracle.com/cloud/">🔴<br/>OCI</a><br/><sub>(Oracle Cloud)</sub></th>
+    <th><a href="https://www.oracle.com/cloud/"><img src="images/oracle.svg" height="50" alt="Oracle Cloud"/><br/>OCI</a><br/><sub>(Oracle Cloud)</sub></th>
     <th><img src="images/openstack.png" height="50" alt="OpenStack"/><br/>OpenStack</th>
     <th>🐧<br/>Open source alternatives</th>
   </tr>
