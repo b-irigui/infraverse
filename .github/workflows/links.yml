@@ -1,4 +1,4 @@
-name: Commits diários
+name: Links
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: commits-diarios
+  group: Links
 
 jobs:
   commits:
