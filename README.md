@@ -27,7 +27,7 @@
 
 | | Section | What you'll find |
 |---|---|---|
-| ☁️ | [Cloud services](#cloud-services) | AWS ↔ Azure ↔ GCP ↔ OpenStack ↔ open source, service by service |
+| ☁️ | [Cloud services](#cloud-services) | AWS ↔ Azure ↔ GCP ↔ OCI ↔ OpenStack ↔ open source, service by service |
 | 🔁 | [CI/CD](#cicd) | Jenkins, GitLab CI, GitHub Actions, CircleCI, Bamboo, Tekton, TeamCity |
 | 🛠️ | [Configuration management](#configuration-management) | Ansible, Puppet, Chef, Salt |
 | 🏗️ | [Provisioning (IaC)](#provisioning) | Terraform, OpenTofu, Pulumi, CloudFormation |
@@ -56,6 +56,7 @@ Every icon links to the service's official page.
     <th><img src="images/aws.png" height="50" alt="AWS"/><br/>AWS</th>
     <th><img src="images/azure.png" height="50" alt="Azure"/><br/>Azure</th>
     <th><img src="images/googlecloud.png" height="50" alt="Google Cloud"/><br/>GCP</th>
+    <th><a href="https://www.oracle.com/cloud/">🔴<br/>OCI</a><br/><sub>(Oracle Cloud)</sub></th>
     <th><img src="images/openstack.png" height="50" alt="OpenStack"/><br/>OpenStack</th>
     <th>🐧<br/>Open source alternatives</th>
   </tr>
@@ -64,6 +65,7 @@ Every icon links to the service's official page.
     <td align="center"><a href="https://aws.amazon.com/ec2/"><img src="images/ec2.png" height="50" alt="EC2"/><br/><b>EC2</b></a></td>
     <td align="center"><a href="https://azure.microsoft.com/products/virtual-machines"><img src="images/azure/virtual_machine.svg" height="50" alt="Azure VM"/><br/><b>Virtual Machines</b></a></td>
     <td align="center"><a href="https://cloud.google.com/compute"><img src="images/gcp_compute_engine.png" height="50" alt="Compute Engine"/><br/><b>Compute Engine</b></a></td>
+    <td align="center"><a href="https://docs.oracle.com/en-us/iaas/Content/Compute/home.htm"><b>Compute</b></a></td>
     <td align="center"><a href="https://docs.openstack.org/nova/latest/"><img src="images/openstack_nova.png" height="50" alt="Nova"/><br/><b>Nova</b></a></td>
     <td align="center"><a href="https://www.ovirt.org/">oVirt</a><br/><a href="https://www.proxmox.com/en/proxmox-virtual-environment/overview">Proxmox VE</a><br/><a href="https://kubevirt.io/">KubeVirt</a></td>
   </tr>
@@ -72,6 +74,7 @@ Every icon links to the service's official page.
     <td align="center"><a href="https://aws.amazon.com/vpc/"><img src="images/aws/vpc.png" height="50" alt="AWS VPC"/><br/><b>VPC</b></a></td>
     <td align="center"><a href="https://learn.microsoft.com/azure/virtual-network/"><img src="images/azure/virtual_network.png" height="50" alt="Azure Virtual Network"/><br/><b>Virtual Network</b></a></td>
     <td align="center"><a href="https://cloud.google.com/vpc"><img src="images/gcp/vpc.png" height="50" alt="GCP VPC"/><br/><b>VPC</b></a></td>
+    <td align="center"><a href="https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/overview.htm"><b>VCN</b></a><br/><sub>(Virtual Cloud Network)</sub></td>
     <td align="center"><a href="https://docs.openstack.org/neutron/latest/"><img src="images/openstack/neutron.png" height="50" alt="Neutron"/><br/><b>Neutron</b></a></td>
     <td align="center"><a href="https://www.openvswitch.org/">Open vSwitch</a><br/><a href="https://www.ovn.org/">OVN</a></td>
   </tr>
@@ -80,6 +83,7 @@ Every icon links to the service's official page.
     <td align="center"><a href="https://aws.amazon.com/s3/"><img src="images/aws/s3.png" height="50" alt="S3"/><br/><b>S3</b></a></td>
     <td align="center"><a href="https://azure.microsoft.com/products/storage/blobs"><img src="images/azure/blob_storage.png" height="50" alt="Blob Storage"/><br/><b>Blob Storage</b></a></td>
     <td align="center"><a href="https://cloud.google.com/storage"><img src="images/gcp/cloud_storage.png" height="50" alt="Cloud Storage"/><br/><b>Cloud Storage</b></a></td>
+    <td align="center"><a href="https://docs.oracle.com/en-us/iaas/Content/Object/home.htm"><b>Object Storage</b></a></td>
     <td align="center"><a href="https://docs.openstack.org/swift/latest/"><img src="images/openstack/swift.png" height="50" alt="Swift"/><br/><b>Swift</b></a></td>
     <td align="center"><a href="https://docs.ceph.com/en/latest/radosgw/">Ceph RGW</a><br/><a href="https://github.com/seaweedfs/seaweedfs">SeaweedFS</a><br/><a href="https://garagehq.deuxfleurs.fr/">Garage</a></td>
   </tr>
@@ -88,6 +92,7 @@ Every icon links to the service's official page.
     <td align="center"><a href="https://aws.amazon.com/ebs/"><img src="images/aws/ebs.png" height="50" alt="EBS"/><br/><b>EBS</b></a></td>
     <td align="center"><a href="https://learn.microsoft.com/azure/virtual-machines/managed-disks-overview"><img src="images/azure/disk_storage.svg" height="50" alt="Managed Disks"/><br/><b>Managed Disks</b></a></td>
     <td align="center"><a href="https://cloud.google.com/persistent-disk"><img src="images/gcp/persistent_disk.png" height="50" alt="Persistent Disk"/><br/><b>Persistent Disk</b></a></td>
+    <td align="center"><a href="https://docs.oracle.com/en-us/iaas/Content/Block/home.htm"><b>Block Volume</b></a></td>
     <td align="center"><a href="https://docs.openstack.org/cinder/latest/"><img src="images/openstack/cinder.png" height="50" alt="Cinder"/><br/><b>Cinder</b></a></td>
     <td align="center"><a href="https://docs.ceph.com/en/latest/rbd/">Ceph RBD</a><br/><a href="https://longhorn.io/">Longhorn</a></td>
   </tr>
@@ -96,6 +101,7 @@ Every icon links to the service's official page.
     <td align="center"><a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html"><img src="images/aws/ami.png" height="50" alt="AMI"/><br/><b>AMI</b></a></td>
     <td align="center"><a href="https://learn.microsoft.com/azure/virtual-machines/shared-image-galleries"><img src="images/azure/images.svg" height="50" alt="Azure Compute Gallery"/><br/><b>Compute Gallery</b></a></td>
     <td align="center"><a href="https://cloud.google.com/compute/docs/images"><b>Images</b></a></td>
+    <td align="center"><a href="https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/managingcustomimages.htm"><b>Custom Images</b></a></td>
     <td align="center"><a href="https://docs.openstack.org/glance/latest/"><img src="images/openstack/glance.png" height="50" alt="Glance"/><br/><b>Glance</b></a></td>
     <td align="center"><a href="https://github.com/canonical/cloud-init">cloud-init</a> + <a href="https://libguestfs.org/">libguestfs</a></td>
   </tr>
@@ -104,6 +110,7 @@ Every icon links to the service's official page.
     <td align="center"><a href="https://aws.amazon.com/iam/"><img src="images/aws/iam.svg" height="50" alt="IAM"/><br/><b>IAM</b></a></td>
     <td align="center"><a href="https://www.microsoft.com/security/business/identity-access/microsoft-entra-id"><img src="images/azure/active_directory.png" height="50" alt="Microsoft Entra ID"/><br/><b>Entra ID</b><br/><sub>(formerly Azure AD)</sub></a></td>
     <td align="center"><a href="https://cloud.google.com/iam"><img src="images/gcp/identity.png" height="50" alt="Cloud IAM"/><br/><b>Cloud IAM</b></a></td>
+    <td align="center"><a href="https://docs.oracle.com/en-us/iaas/Content/Identity/home.htm"><b>IAM</b></a><br/><sub>(with Identity Domains)</sub></td>
     <td align="center"><a href="https://docs.openstack.org/keystone/latest/"><img src="images/openstack/keystone.png" height="50" alt="Keystone"/><br/><b>Keystone</b></a></td>
     <td align="center"><a href="https://www.keycloak.org/">Keycloak</a><br/><a href="https://www.freeipa.org/">FreeIPA</a></td>
   </tr>
@@ -112,6 +119,7 @@ Every icon links to the service's official page.
     <td align="center"><a href="https://aws.amazon.com/elasticloadbalancing/"><img src="images/aws/elastic_load_balancing.png" height="50" alt="ELB"/><br/><b>Elastic Load Balancing</b></a></td>
     <td align="center"><a href="https://learn.microsoft.com/azure/load-balancer/"><img src="images/azure/load_balancer.png" height="50" alt="Azure Load Balancer"/><br/><b>Load Balancer</b></a></td>
     <td align="center"><a href="https://cloud.google.com/load-balancing"><img src="images/gcp/load_balancing.png" height="50" alt="Cloud Load Balancing"/><br/><b>Cloud Load Balancing</b></a></td>
+    <td align="center"><a href="https://docs.oracle.com/en-us/iaas/Content/Balance/home.htm"><b>Load Balancer</b></a></td>
     <td align="center"><a href="https://docs.openstack.org/octavia/latest/"><img src="images/openstack/octavia.png" height="50" alt="Octavia"/><br/><b>Octavia</b></a></td>
     <td align="center"><a href="https://www.haproxy.org/">HAProxy</a><br/><a href="https://nginx.org/">NGINX</a><br/><a href="https://traefik.io/traefik/">Traefik</a><br/><a href="https://www.envoyproxy.io/">Envoy</a></td>
   </tr>
@@ -120,6 +128,7 @@ Every icon links to the service's official page.
     <td align="center"><a href="https://aws.amazon.com/kinesis/"><img src="images/aws/kinesis.png" height="50" alt="Kinesis"/><br/><b>Kinesis</b></a></td>
     <td align="center"><a href="https://azure.microsoft.com/products/event-hubs"><b>Event Hubs</b></a><br/><sub>+ <a href="https://azure.microsoft.com/products/stream-analytics">Stream Analytics</a> for processing</sub></td>
     <td align="center"><a href="https://cloud.google.com/pubsub"><img src="images/gcp/pub_sub.svg" height="50" alt="Pub/Sub"/><br/><b>Pub/Sub</b></a></td>
+    <td align="center"><a href="https://docs.oracle.com/en-us/iaas/Content/Streaming/home.htm"><b>Streaming</b></a><br/><sub>Kafka-compatible API</sub></td>
     <td align="center">😢<br/>No native service</td>
     <td align="center"><a href="https://kafka.apache.org/"><img src="images/kafka.png" height="50" alt="Apache Kafka"/><br/><b>Kafka</b></a><br/><a href="https://pulsar.apache.org/">Pulsar</a></td>
   </tr>
@@ -204,9 +213,9 @@ Every icon links to the service's official page.
 
 ### Configuration how-tos
 
-| | Jenkins | GitLab CI | CircleCI | Bamboo |
-|---|:---:|:---:|:---:|:---:|
-| **Run a job on a specific node** | [Agent](cicd/jenkins/node.md) | [Runner](cicd/gitlab/node.md) | [Resource class / runner](cicd/circleci/node.md) | [Agent](cicd/bamboo/node.md) |
+| | Jenkins | GitLab CI | GitHub Actions | CircleCI | Bamboo |
+|---|:---:|:---:|:---:|:---:|:---:|
+| **Run a job on a specific node** | [Agent](cicd/jenkins/node.md) | [Runner](cicd/gitlab/node.md) | [Runner](cicd/github-actions/node.md) | [Resource class / runner](cicd/circleci/node.md) | [Agent](cicd/bamboo/node.md) |
 
 ---
 
